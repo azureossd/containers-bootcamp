@@ -1,4 +1,4 @@
-FROM node:26.14
+FROM node:26.15
 RUN mkdir /client
 WORKDIR /client
 COPY package.json /client/
